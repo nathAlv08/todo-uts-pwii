@@ -1,6 +1,6 @@
 # To-Do List App (UTS Pemrograman Web II)
 
-Kode sumber aplikasi ini dibuat oleh Nathan Alvino Fam pada 2026 untuk mengerjakan soal UTS Pemrograman Web II.
+Kode sumber aplikasi ini dibuat oleh Nathan Alvino Fam pada 2026 untuk mengerjakan perbaikanUTS Pemrograman Web II.
 
 ## Identitas
 - **Nama:** Nathan Alvino Fam
